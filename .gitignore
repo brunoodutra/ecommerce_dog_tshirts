@@ -1,77 +1,118 @@
-# Dependencies
-node_modules/
+# ===== PYTHON =====
+# Byte-compiled / optimized / DLL files
 __pycache__/
+*.py[cod]
+*$py.class
 *.pyc
 *.pyo
 *.pyd
+
+# C extensions
 *.so
-*.egg
-*.egg-info/
-dist/
+
+# Distribution / packaging
+.Python
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
 
 # Virtual environments
 venv/
 env/
 ENV/
+.venv/
+.env/
+backend/dog_tshirts_backend/venv/
+backend/dog_tshirts_backend/.venv/
 
-# IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-*~
+# Flask
+instance/
+.webassets-cache
+*.db
+*.sqlite
+*.sqlite3
 
-# Logs
-*.log
+# ===== NODE.JS / REACT =====
+# Dependencies
+node_modules/
 npm-debug.log*
 pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Environment variables
+# Build outputs
+dist/
+build/
+.next/
+out/
+*.tsbuildinfo
+
+# ===== ENVIRONMENT VARIABLES =====
 .env
 .env.local
 .env.development.local
 .env.test.local
 .env.production.local
 
-# Build outputs
-/dist
-/build
-/.next
-/out
+# ===== IDE / EDITOR FILES =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
 
-# OS files
+# ===== LOGS =====
+*.log
+logs/
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===== OS FILES =====
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
+desktop.ini
 
-# Database
-*.db
-*.sqlite
-*.sqlite3
-
-# Temporary files
+# ===== TEMPORARY FILES =====
 *.tmp
 *.temp
+*.bak
+*.swp
+*~.nib
 
-# Python
-*.pyc
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-pip-log.txt
-pip-delete-this-directory.txt
+# ===== UPLOADS / MEDIA =====
+uploads/
+media/
+static/uploads/
 
-# Flask
-instance/
-.webassets-cache
+# ===== TEST FILES =====
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
 
-# React
-node_modules/
-dist/
-build/
-*.tsbuildinfo
+# ===== DEPLOYMENT =====
+.vercel
+.netlify

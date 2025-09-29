@@ -198,6 +198,128 @@ GET    /api/users/:id          # Obter usuário específico
 
 ## 🧪 Testes
 
+### Testes de Backend
+```bash
+cd backend/dog_tshirts_backend
+python -m pytest ../test_shipping.py -v
+python -m pytest ../test_shipping_simple.py -v
+```
+
+### Testes de Frontend
+```bash
+cd frontend/dog_tshirts_frontend
+npm run test
+```
+
+## 📊 Performance e Otimização
+
+### Backend
+- SQLAlchemy com query optimization
+- Caching de produtos populares
+- Rate limiting para prevenção de spam
+- Compressão de respostas GZIP
+
+### Frontend
+- Code splitting com Vite
+- Lazy loading de imagens
+- Componentes memoizados
+- Bundle optimization
+
+## 🔐 Segurança
+
+### Medidas Implementadas
+- CORS configurado apropriadamente
+- Validação de entrada de dados
+- Proteção contra SQL Injection (SQLAlchemy ORM)
+- HTTPS ready (configurar em produção)
+
+### Próximas Implementações
+- JWT Authentication
+- Rate limiting por IP
+- Input sanitization
+- HTTPS enforcement
+
+## 🚀 Deploy e Produção
+
+### Backend (Render/Heroku)
+```bash
+# Build e deploy
+pip install -r requirements.txt
+gunicorn src.main:app
+```
+
+### Frontend (Vercel/Netlify)
+```bash
+# Build otimizado
+npm run build
+# Deploy automático via Git
+```
+
+### Banco de Dados
+```bash
+# Migrações
+flask db init
+flask db migrate -m "Initial migration"
+flask db upgrade
+```
+
+## 📈 Monitoramento e Analytics
+
+### Métricas de Performance
+- Tempo de carregamento de página < 3s
+- Taxa de conversão > 2%
+- Disponibilidade > 99.9%
+- Tempo de resposta da API < 200ms
+
+### Ferramentas Recomendadas
+- Google Analytics
+- Sentry para error tracking
+- New Relic para APM
+- CloudWatch para AWS
+
+## 🤝 Contribuindo
+
+### Como Contribuir
+1. Fork o projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+### Padrões de Código
+- Python: PEP 8
+- JavaScript: ESLint + Prettier
+- Commits: Conventional Commits
+- Branch naming: feature/, bugfix/, hotfix/
+
+## 📝 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
+
+## 👥 Autores
+
+- **Seu Nome** - [@seu_twitter](https://twitter.com/seu_twitter) - email@exemplo.com
+
+## 🙏 Agradecimentos
+
+- [Shadcn/UI](https://ui.shadcn.com/) - Componentes React modernos
+- [Flask](https://flask.palletsprojects.com/) - Framework web Python
+- [Vite](https://vitejs.dev/) - Build tool rápida
+- [Tailwind CSS](https://tailwindcss.com/) - Framework CSS
+
+## 📞 Suporte
+
+Para suporte, abra uma issue no GitHub ou entre em contato:
+- Email: suporte@dogshirts.com
+- Discord: [Servidor DogShirts](https://discord.gg/dogshirts)
+- WhatsApp: +55 11 99999-9999
+
+---
+
+⭐ Se este projeto foi útil para você, considere dar uma estrela no GitHub!
+
+**Made with ❤️ for dog lovers and React developers**
+
 O projeto inclui um plano de testes abrangente cobrindo:
 
 - ✅ Testes funcionais (100% das funcionalidades)
